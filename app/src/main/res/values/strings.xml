@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TrafficLights</string>
+    <string name="red">Красный</string>
+    <string name="yellow">Жёлтый</string>
+    <string name="green">Зелёный</string>
+    <string name="auto">Авто</string>
+    <string name="stop">Стоп</string>
+    <string name="timer_default">01:00</string>
+</resources>
